@@ -1,0 +1,13 @@
+# Recovering a clean measurement from noisy reports
+
+A destructive detector has unknown but stable input phases. During calibration it may confuse the labels. Can it be removed before the data arrive and still supply a **perfect measurement on heralded success**?
+
+With unknown input phases and a full-entry target basis, exact heralded measurement retrieval from noisy destructive training calls is possible precisely when the support projectors of the known effects jointly connect all input coordinates.
+
+Scope. Independent destructive uses of D† E_y D, unknown fixed diagonal unitary D. Exact target H D measured in the standard basis with H known unitary and all entries nonzero. Fixed dimension, unrestricted storage. No optimal call claim.
+
+- Read [the overview](README.md) for the physical task.
+- Start with [What an ambiguous detector can reveal](science/model.md) for conventions and the first reduction.
+- Use [Extracting relative phases by antisymmetry](science/proof.md) for the rest of the derivation.
+- Follow [the study path](learning/README.md) for the educational source and milestones.
+- Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
