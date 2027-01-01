@@ -196,3 +196,9 @@ Builds on M23, M27, M28 · [Extracting relative phases by antisymmetry](../scien
 Combine the obstruction with concentration of multinomial occupations. Connected support guarantees arbitrarily high exact success at fixed dimension, with no uniform cost bound.
 
 Builds on M14, M15, M24, M29 · [Extracting relative phases by antisymmetry](../science/proof.md)
+
+## Which sparse targets can be recovered perfectly?
+
+Draw the support graph and divide its vertices into connected components. A target vector supported on one component differs operationally from a superposition joining two components, even when both vectors are sparse.
+
+[Follow the argument](../science/sparse-targets.md) · [Check the example](../verification/check_sparse_targets.py)

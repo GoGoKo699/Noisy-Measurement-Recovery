@@ -9,3 +9,7 @@ Disconnected components give distinct targets with comparable training Choi matr
 **Boundary.** Independent destructive uses of D† E_y D, unknown fixed diagonal unitary D. Exact target H D measured in the standard basis with H known unitary and all entries nonzero. Fixed dimension, unrestricted storage. No optimal call claim.
 
 [Overview](../README.md) · [Comparison with prior results](../references/README.md) · [Checks](../verification/README.md)
+
+## [Which sparse targets can be recovered perfectly?](sparse-targets.md)
+
+An arbitrary finite rank-one target POVM admits exact heralded retrieval precisely when each outcome lies within one support-graph component, and then success can approach one.
