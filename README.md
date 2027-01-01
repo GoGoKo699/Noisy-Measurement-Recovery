@@ -15,6 +15,12 @@ A qutrit Fourier detector can pass this test even if every report leaves two pos
 
 Run `python3 verification/check.py` at the repository root. See the [finite checks](verification/README.md) for requirements and expected output.
 
+## Which sparse targets can be recovered perfectly?
+
+An arbitrary finite rank-one target POVM admits exact heralded retrieval precisely when each outcome lies within one support-graph component, and then success can approach one.
+
+[Derivation](science/sparse-targets.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_sparse_targets.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

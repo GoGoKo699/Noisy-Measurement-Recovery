@@ -11,3 +11,6 @@ Scope. Independent destructive uses of D† E_y D, unknown fixed diagonal unitar
 - Use [Extracting relative phases by antisymmetry](science/proof.md) for the rest of the derivation.
 - Follow [the study path](learning/README.md) for the educational source and milestones.
 - Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
+
+Which sparse targets can be recovered perfectly?
+An arbitrary finite rank-one target POVM admits exact heralded retrieval precisely when each outcome lies within one support-graph component, and then success can approach one. See science/sparse-targets.md for the assumptions and proof, learning/README.md for the intuition and verification/check_sparse_targets.py for the finite check.
